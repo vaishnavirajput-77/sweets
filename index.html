@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mithāī Maison — India's finest artisanal sweets. Experience the luxury of handcrafted Gulab Jamun, Kaju Katli, Rasgulla, Motichoor Ladoo, and Jalebi made with premium ingredients.">
+    <meta name="keywords" content="Indian sweets, mithai, luxury sweets, Gulab Jamun, Kaju Katli, Rasgulla, Ladoo, Jalebi, artisan, premium">
+    <title>Mithāī Maison — Artisanal Indian Sweets</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <span class="preloader-text">Mithāī Maison</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">Mithāī Maison</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#collection" class="nav-link" data-section="collection">Collection</a></li>
+                <li><a href="#story" class="nav-link" data-section="story">Our Story</a></li>
+                <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">Est. 1947</div>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="hero-title-line">The Art of</span>
+                <span class="hero-title-line hero-title-accent">Indian Sweets</span>
+            </h1>
+            <p class="hero-tagline animate-on-scroll">Every Sweet Tells a Desi Story.</p>
+            <p class="hero-subtitle animate-on-scroll">
+                Handcrafted with centuries-old recipes, the finest saffron, and the purest desi ghee. 
+                Each piece is a masterwork of flavor and tradition.
+            </p>
+            <div class="hero-cta animate-on-scroll">
+                <a href="#collection" class="btn btn-primary" id="hero-explore-btn">Explore Collection</a>
+                <a href="#story" class="btn btn-outline" id="hero-story-btn">Our Heritage</a>
+            </div>
+            <div class="hero-stats animate-on-scroll">
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="75">0</span><span class="hero-stat-suffix">+</span>
+                    <span class="hero-stat-label">Years of Legacy</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="50">0</span><span class="hero-stat-suffix">+</span>
+                    <span class="hero-stat-label">Varieties</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-count="100">0</span><span class="hero-stat-suffix">%</span>
+                    <span class="hero-stat-label">Pure Ingredients</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image-container animate-on-scroll">
+            <div class="hero-image-glow"></div>
+            <img src="images/hero_banner.png" alt="Floating saffron-infused Indian sweets with pistachios — luxury mithai artistry" class="hero-image" id="hero-image">
+        </div>
+        <div class="hero-scroll-indicator" id="hero-scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee Ribbon -->
+    <div class="marquee-ribbon">
+        <div class="marquee-track">
+            <span>✦ Handcrafted with Love</span>
+            <span>✦ Premium Saffron</span>
+            <span>✦ Pure Desi Ghee</span>
+            <span>✦ Silver Vark Finish</span>
+            <span>✦ Traditional Recipes</span>
+            <span>✦ Zero Preservatives</span>
+            <span>✦ Handcrafted with Love</span>
+            <span>✦ Premium Saffron</span>
+            <span>✦ Pure Desi Ghee</span>
+            <span>✦ Silver Vark Finish</span>
+            <span>✦ Traditional Recipes</span>
+            <span>✦ Zero Preservatives</span>
+        </div>
+    </div>
+
+    <!-- Collection Section -->
+    <section id="collection" class="collection-section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Our Signature Collection</span>
+                <h2 class="section-title">Exquisite <em>Indulgences</em></h2>
+                <p class="section-description">
+                    Each sweet is a testament to our master halwais' dedication — 
+                    crafted with precision, passion, and the finest ingredients from across India.
+                </p>
+            </div>
+
+            <div class="sweets-grid" id="sweets-grid">
+
+                <!-- Gulab Jamun Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-gulab-jamun" data-sweet="gulab-jamun">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/gulab_jamun.png" alt="Macro shot of glistening Gulab Jamun sliced in half, showing syrup-soaked center with pistachio garnish" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="gulab-jamun" aria-label="Quick view Gulab Jamun">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge">Bestseller</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Gulab Jamun</h3>
+                        <p class="sweet-card-desc">Soft, deep-fried milk-solid spheres soaked in a warm, cardamom-infused rose water syrup.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">40g – 50g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">150 – 170 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹45 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-gulab-jamun">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Kaju Katli Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-kaju-katli" data-sweet="kaju-katli">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/kaju_katli.png" alt="Minimalist stack of Kaju Katli on dark slate plate, silver vark reflecting soft ambient light" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="kaju-katli" aria-label="Quick view Kaju Katli">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-premium">Premium</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Kaju Katli</h3>
+                        <p class="sweet-card-desc">An elegant, diamond-shaped fudge made from premium cashews and sugar, topped with edible silver leaf.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">15g – 20g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">40 – 55 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹65 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-kaju-katli">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Rasgulla Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-rasgulla" data-sweet="rasgulla">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/rasgulla.png" alt="Spongy white Rasgulla cottage cheese balls in brass bowl with clear sugar syrup" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="rasgulla" aria-label="Quick view Rasgulla">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-classic">Bengali Classic</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Rasgulla</h3>
+                        <p class="sweet-card-desc">Spongy, snowy-white Chenna balls cooked in a light, clear sugar syrup. A Bengali classic.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">30g – 40g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">80 – 110 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹35 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-rasgulla">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Motichoor Ladoo Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-motichoor-ladoo" data-sweet="motichoor-ladoo">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/motichoor_ladoo.png" alt="Close-up of golden Motichoor Ladoo with saffron strand and almond fragment showing grainy texture" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="motichoor-ladoo" aria-label="Quick view Motichoor Ladoo">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-festive">Festive Favourite</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Motichoor Ladoo</h3>
+                        <p class="sweet-card-desc">Tiny, melt-in-the-mouth gram flour pearls fried in desi ghee and bound together with saffron syrup.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">30g – 35g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">130 – 150 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹40 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-motichoor-ladoo">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Jalebi Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-jalebi" data-sweet="jalebi">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/jalebi.png" alt="Crispy golden-orange Jalebi swirls glistening with sugar syrup, warm cinematic lighting" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="jalebi" aria-label="Quick view Jalebi">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-hot">Served Warm</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Jalebi</h3>
+                        <p class="sweet-card-desc">Crispy, golden-orange swirls of fermented batter, deep-fried and dipped in hot syrup. Best served warm.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">25g – 30g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">90 – 110 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹30 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-jalebi">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Rasmalai Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-rasmalai" data-sweet="rasmalai">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/rasmalai.png" alt="Luxurious Rasmalai discs in creamy saffron-infused rabri, garnished with pistachios" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="rasmalai" aria-label="Quick view Rasmalai">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-premium">Royal Pick</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Rasmalai</h3>
+                        <p class="sweet-card-desc">Soft, flattened chenna discs soaked in thick, creamy saffron-infused rabri. A royal indulgence.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">50g – 60g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">120 – 150 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹55 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-rasmalai">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Barfi Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-barfi" data-sweet="barfi">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/barfi.png" alt="Diamond-shaped Milk Barfi with silver leaf on dark marble surface" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="barfi" aria-label="Quick view Barfi">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge">Timeless Classic</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Barfi</h3>
+                        <p class="sweet-card-desc">Rich milk fudge with a smooth, creamy texture topped with edible silver leaf and crushed nuts.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">20g – 30g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">90 – 120 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹50 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-barfi">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Mysore Pak Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-mysore-pak" data-sweet="mysore-pak">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/mysore_pak.png" alt="Golden ghee-rich Mysore Pak cubes stacked on a brass plate" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="mysore-pak" aria-label="Quick view Mysore Pak">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-festive">South Indian Star</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Mysore Pak</h3>
+                        <p class="sweet-card-desc">Melt-in-the-mouth gram flour sweet drenched in pure ghee. A royal recipe from the Mysore palace.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">25g – 35g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">140 – 170 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹50 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-mysore-pak">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sandesh Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-sandesh" data-sweet="sandesh">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/sandesh.png" alt="Beautifully molded Bengali Sandesh in flower shapes, pastel colored" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="sandesh" aria-label="Quick view Sandesh">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-classic">Bengali Art</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Sandesh</h3>
+                        <p class="sweet-card-desc">Delicate, molded cottage cheese sweet from Bengal — lightly sweetened and beautifully shaped like flowers.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">20g – 25g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">60 – 80 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹40 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-sandesh">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Peda Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-peda" data-sweet="peda">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/peda.png" alt="Golden-brown Peda rounds with pistachio slivers and saffron on dark wooden board" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="peda" aria-label="Quick view Peda">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-hot">Temple Favourite</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Peda</h3>
+                        <p class="sweet-card-desc">Dense, rich milk candy slow-cooked to golden perfection. The iconic prasad sweet of Mathura.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">15g – 20g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">70 – 90 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹35 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-peda">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Soan Papdi Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-soan-papdi" data-sweet="soan-papdi">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/soan_papdi.png" alt="Flaky layered Soan Papdi cubes dusted with sugar and garnished with nuts" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="soan-papdi" aria-label="Quick view Soan Papdi">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge">Diwali Special</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Soan Papdi</h3>
+                        <p class="sweet-card-desc">Flaky, crispy-layered sweet that melts on contact. Delicate strands of gram flour, ghee, and cardamom.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">25g – 30g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">100 – 130 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹30 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-soan-papdi">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Cham Cham Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-cham-cham" data-sweet="cham-cham">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/cham_cham.png" alt="Bengali Cham Cham coated in coconut on brass plate" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="cham-cham" aria-label="Quick view Cham Cham">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-classic">Bengali Delight</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Cham Cham</h3>
+                        <p class="sweet-card-desc">Oblong-shaped chenna dumplings soaked in syrup, coated with coconut flakes. A Bengali masterpiece.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">40g – 50g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">110 – 140 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹40 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-cham-cham">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ghevar Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-ghevar" data-sweet="ghevar">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/ghevar.png" alt="Rajasthani Ghevar honeycomb sweet with rabri topping" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="ghevar" aria-label="Quick view Ghevar">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-festive">Teej Special</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Ghevar</h3>
+                        <p class="sweet-card-desc">Disc-shaped Rajasthani honeycomb sweet with intricate lattice, topped with rabri and silver vark.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">80g – 120g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">250 – 350 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹120 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-ghevar">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Kalakand Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-kalakand" data-sweet="kalakand">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/kalakand.png" alt="Soft grainy Kalakand milk cake with pistachios and silver leaf" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="kalakand" aria-label="Quick view Kalakand">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-premium">Alwar Famous</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Kalakand</h3>
+                        <p class="sweet-card-desc">Soft, grainy milk cake with a distinctive crumbly texture. The pride of Alwar, Rajasthan.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">30g – 40g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">100 – 130 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹55 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-kalakand">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Rabri Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-rabri" data-sweet="rabri">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/rabri.png" alt="Rich thick Rabri in earthen kulhad with saffron and nuts" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="rabri" aria-label="Quick view Rabri">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-hot">Served Chilled</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Rabri</h3>
+                        <p class="sweet-card-desc">Rich, thick reduced milk dessert with layers of cream, flavored with saffron and cardamom.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">100g – 120g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">180 – 220 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹70 <small>/bowl</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-rabri">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Imarti Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-imarti" data-sweet="imarti">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/imarti.png" alt="Deep-orange flower-shaped Imarti glistening with sugar syrup" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="imarti" aria-label="Quick view Imarti">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-festive">Festive Gem</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Imarti</h3>
+                        <p class="sweet-card-desc">Flower-shaped crispy sweet made from urad dal batter, deep-fried to perfection and dipped in syrup.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">30g – 40g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">100 – 130 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹35 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-imarti">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Balushahi Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-balushahi" data-sweet="balushahi">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/balushahi.png" alt="Golden-brown flaky Balushahi with sugar glaze" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="balushahi" aria-label="Quick view Balushahi">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge">Heritage Sweet</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Balushahi</h3>
+                        <p class="sweet-card-desc">Flaky, glazed deep-fried pastry with a soft interior. The desi doughnut — rich, crispy, and divine.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">35g – 45g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">150 – 180 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹40 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-balushahi">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Coconut Ladoo Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-coconut-ladoo" data-sweet="coconut-ladoo">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/coconut_ladoo.png" alt="White Coconut Ladoo balls with green cardamom" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="coconut-ladoo" aria-label="Quick view Coconut Ladoo">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-classic">Quick Fix</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Coconut Ladoo</h3>
+                        <p class="sweet-card-desc">Sweet, chewy balls of desiccated coconut and condensed milk, flavored with cardamom. Pure bliss.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">20g – 25g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">80 – 100 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹25 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-coconut-ladoo">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Malpua Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-malpua" data-sweet="malpua">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/malpua.png" alt="Golden crispy Malpua pancakes drizzled with syrup" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="malpua" aria-label="Quick view Malpua">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-hot">Served Hot</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Malpua</h3>
+                        <p class="sweet-card-desc">Crispy-edged sweet pancakes dipped in sugar syrup, served with rabri. A Varanasi specialty.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">40g – 50g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">130 – 160 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹45 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-malpua">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Kesar Pista Kulfi Card -->
+                <article class="sweet-card animate-on-scroll" id="sweet-kulfi" data-sweet="kulfi">
+                    <div class="sweet-card-image-wrapper">
+                        <img src="images/kesar_pista_kulfi.png" alt="Kesar Pista Kulfi — Indian frozen dessert with saffron and pistachios" class="sweet-card-image" loading="lazy">
+                        <div class="sweet-card-overlay">
+                            <button class="sweet-card-quick-view" data-sweet="kulfi" aria-label="Quick view Kesar Pista Kulfi">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+                        <div class="sweet-card-badge badge-premium">Summer Star</div>
+                    </div>
+                    <div class="sweet-card-body">
+                        <h3 class="sweet-card-name">Kesar Pista Kulfi</h3>
+                        <p class="sweet-card-desc">Dense, creamy frozen dessert with saffron and pistachios. India's original ice cream — richer and dreamier.</p>
+                        <div class="sweet-card-meta">
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Weight</span>
+                                <span class="meta-value">80g – 100g</span>
+                            </div>
+                            <div class="sweet-meta-item">
+                                <span class="meta-label">Calories</span>
+                                <span class="meta-value">160 – 200 kcal</span>
+                            </div>
+                        </div>
+                        <div class="sweet-card-footer">
+                            <span class="sweet-price">₹60 <small>/piece</small></span>
+                            <button class="btn btn-sm btn-gold" id="btn-order-kulfi">Order Now</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Story / Heritage Section -->
+    <section id="story" class="story-section">
+        <div class="story-bg-pattern"></div>
+        <div class="section-container">
+            <div class="story-grid">
+                <div class="story-content animate-on-scroll">
+                    <span class="section-tag">Our Heritage</span>
+                    <h2 class="section-title">Three Generations of <em>Sweetness</em></h2>
+                    <p class="story-text">
+                        Since 1947, the year India embraced freedom, Mithāī Maison has been crafting 
+                        sweets that tell the story of our land. Our founder, Master Halwai Shri Ramprasad, 
+                        believed that every mithai should be a celebration — of purity, of tradition, 
+                        and of the finest ingredients.
+                    </p>
+                    <p class="story-text">
+                        Today, three generations later, we continue his legacy. Our saffron comes from the fields 
+                        of Pampore, Kashmir. Our cashews from the plantations of Goa. Our pure desi ghee is 
+                        hand-churned every morning. We use no preservatives, no artificial colors, and 
+                        no shortcuts.
+                    </p>
+                    <div class="story-features">
+                        <div class="story-feature">
+                            <div class="story-feature-icon">🏔️</div>
+                            <div>
+                                <h4>Kashmiri Saffron</h4>
+                                <p>Sourced from Pampore — the saffron capital of India</p>
+                            </div>
+                        </div>
+                        <div class="story-feature">
+                            <div class="story-feature-icon">🥛</div>
+                            <div>
+                                <h4>Farm-Fresh Dairy</h4>
+                                <p>Hand-churned desi ghee and khoya from our own dairy</p>
+                            </div>
+                        </div>
+                        <div class="story-feature">
+                            <div class="story-feature-icon">🌿</div>
+                            <div>
+                                <h4>Zero Preservatives</h4>
+                                <p>100% natural — made fresh daily with traditional methods</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-visual animate-on-scroll">
+                    <div class="story-image-stack">
+                        <div class="story-image-frame story-frame-1">
+                            <img src="images/motichoor_ladoo.png" alt="Golden Motichoor Ladoo — traditional craftsmanship" loading="lazy">
+                        </div>
+                        <div class="story-image-frame story-frame-2">
+                            <img src="images/kaju_katli.png" alt="Premium Kaju Katli — silver vark elegance" loading="lazy">
+                        </div>
+                        <div class="story-accent-circle"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Process Section -->
+    <section id="experience" class="experience-section">
+        <div class="section-container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">The Mithāī Experience</span>
+                <h2 class="section-title">From Our Kitchen to <em>Your Celebration</em></h2>
+            </div>
+
+            <div class="process-timeline">
+                <div class="process-step animate-on-scroll" id="process-step-1">
+                    <div class="process-number">01</div>
+                    <div class="process-content">
+                        <h3>Sourcing the Finest</h3>
+                        <p>Every ingredient is hand-selected from its place of origin — Kashmiri saffron, Goan cashews, and farm-fresh dairy from the Gangetic plains.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll" id="process-step-2">
+                    <div class="process-number">02</div>
+                    <div class="process-content">
+                        <h3>Artisan Craftsmanship</h3>
+                        <p>Our master halwais follow recipes passed down through three generations. No machines — just skilled hands, copper vessels, and slow fires.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll" id="process-step-3">
+                    <div class="process-number">03</div>
+                    <div class="process-content">
+                        <h3>Quality Assurance</h3>
+                        <p>Each batch is tasted, tested, and approved before it leaves our kitchen. We maintain the highest standards of hygiene and consistency.</p>
+                    </div>
+                </div>
+                <div class="process-step animate-on-scroll" id="process-step-4">
+                    <div class="process-number">04</div>
+                    <div class="process-content">
+                        <h3>Luxurious Packaging</h3>
+                        <p>Presented in handcrafted boxes with silk liners and gold foil detailing — every order is an experience worthy of a celebration.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="testimonials-wrapper animate-on-scroll">
+                <h3 class="testimonials-title">What our patrons say</h3>
+                <div class="testimonials-carousel" id="testimonials-carousel">
+                    <div class="testimonial-card active" id="testimonial-1">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The Kaju Katli from Mithāī Maison is unlike anything I've ever tasted. It melts on the tongue like silk. Truly the finest in India."</p>
+                        <div class="testimonial-author">
+                            <span class="testimonial-name">Priya Sharma</span>
+                            <span class="testimonial-location">Mumbai</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" id="testimonial-2">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"We've been ordering from them for every festival for over 20 years. The quality has never once wavered. A true institution."</p>
+                        <div class="testimonial-author">
+                            <span class="testimonial-name">Rajesh Gupta</span>
+                            <span class="testimonial-location">Delhi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" id="testimonial-3">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The packaging alone makes you feel special. And then you taste the Gulab Jamun — and you understand why they've lasted 75 years."</p>
+                        <div class="testimonial-author">
+                            <span class="testimonial-name">Ananya Iyer</span>
+                            <span class="testimonial-location">Bengaluru</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-dots" id="testimonial-dots">
+                    <button class="testimonial-dot active" data-index="0" aria-label="Testimonial 1"></button>
+                    <button class="testimonial-dot" data-index="1" aria-label="Testimonial 2"></button>
+                    <button class="testimonial-dot" data-index="2" aria-label="Testimonial 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Make Your Celebration <em>Sweeter</em></h2>
+                    <p class="contact-text">
+                        Whether it's a wedding, a festival, a corporate gift, or a simple craving —
+                        we craft custom assortments tailored to your occasion.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Visit Our Boutique</h4>
+                                <p>42 Chandni Chowk, Old Delhi, India 110006</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>orders@mithaimaison.in</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper animate-on-scroll">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" name="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-email">Email</label>
+                                <input type="email" id="contact-email" name="email" placeholder="your@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-phone">Phone</label>
+                                <input type="tel" id="contact-phone" name="phone" placeholder="+91 XXXXX XXXXX">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-occasion">Occasion</label>
+                            <select id="contact-occasion" name="occasion">
+                                <option value="">Select occasion...</option>
+                                <option value="wedding">Wedding</option>
+                                <option value="diwali">Diwali</option>
+                                <option value="holi">Holi</option>
+                                <option value="corporate">Corporate Gifting</option>
+                                <option value="birthday">Birthday</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="4" placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+                            Send Inquiry
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="site-footer">
+        <div class="footer-top">
+            <div class="section-container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <span class="logo-icon">✦</span>
+                            <span class="logo-text">Mithāī Maison</span>
+                        </a>
+                        <p class="footer-tagline">Every Sweet Tells a Desi Story. — Crafting India's finest sweets since 1947.</p>
+                    </div>
+                    <div class="footer-links-group">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#collection">Our Collection</a></li>
+                            <li><a href="#story">Our Heritage</a></li>
+                            <li><a href="#experience">Experience</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-group">
+                        <h4>Signature Sweets</h4>
+                        <ul>
+                            <li><a href="#sweet-gulab-jamun">Gulab Jamun</a></li>
+                            <li><a href="#sweet-kaju-katli">Kaju Katli</a></li>
+                            <li><a href="#sweet-rasgulla">Rasgulla</a></li>
+                            <li><a href="#sweet-motichoor-ladoo">Motichoor Ladoo</a></li>
+                            <li><a href="#sweet-jalebi">Jalebi</a></li>
+                            <li><a href="#sweet-rasmalai">Rasmalai</a></li>
+                            <li><a href="#sweet-barfi">Barfi</a></li>
+                            <li><a href="#sweet-mysore-pak">Mysore Pak</a></li>
+                            <li><a href="#sweet-sandesh">Sandesh</a></li>
+                            <li><a href="#sweet-peda">Peda</a></li>
+                            <li><a href="#sweet-soan-papdi">Soan Papdi</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-group">
+                        <h4>Follow Us</h4>
+                        <div class="footer-socials">
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter / X">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="section-container">
+                <p>&copy; 2026 Mithāī Maison. All rights reserved. Crafted with ❤️ in India.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal" id="sweet-modal">
+            <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image-wrapper">
+                    <img src="" alt="" class="modal-image" id="modal-image">
+                </div>
+                <div class="modal-info">
+                    <h2 class="modal-title" id="modal-title"></h2>
+                    <p class="modal-desc" id="modal-desc"></p>
+                    <div class="modal-nutrition" id="modal-nutrition">
+                        <div class="nutrition-item">
+                            <span class="nutrition-label">Weight per piece</span>
+                            <span class="nutrition-value" id="modal-weight"></span>
+                        </div>
+                        <div class="nutrition-item">
+                            <span class="nutrition-label">Calories per piece</span>
+                            <span class="nutrition-value" id="modal-calories"></span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-full" id="modal-order-btn">Add to Order</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="music-toggle" aria-label="Toggle background music" title="Toggle Music">
+        <span class="music-icon" id="music-icon">🔇</span>
+        <span class="music-label" id="music-label">Play Music</span>
+    </button>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="background-music.js"></script>
+</body>
+</html>
